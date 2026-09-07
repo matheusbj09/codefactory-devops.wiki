@@ -1,0 +1,1 @@
+esse projeto é meu trabalho de DevOps sobre o caso da CodeFactory, aqui eu explico como rodar tudo
